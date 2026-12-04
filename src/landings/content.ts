@@ -55,10 +55,10 @@ export const CARO = {
 export const viaje: LandingContent = {
   slug: 'viaje-con-hijos',
   waMessage:
-    'Hola Carolina, quiero consultar por la autorización para viajar al exterior con mi hijo.',
+    'Hola, quiero consultar por la autorización para viajar al exterior con mi hijo.',
   hero: {
     eyebrow: 'Autorización de viaje · Derecho de Familia',
-    lead: '¿Estás separado y querés ',
+    lead: '¿Estás separado/a y querés ',
     highlight: 'viajar al exterior con tu hijo?',
     subtitle:
       'Vas a necesitar la autorización del otro progenitor. Te orientamos para conseguirla y, si no hay acuerdo, para pedirla ante el juez a tiempo.',
@@ -144,7 +144,7 @@ export const viaje: LandingContent = {
 
 export const uniones: LandingContent = {
   slug: 'uniones-convivenciales',
-  waMessage: 'Hola Carolina, quiero consultar por mi unión convivencial.',
+  waMessage: 'Hola, quiero consultar por mi unión convivencial.',
   hero: {
     eyebrow: 'Uniones convivenciales · Derecho de Familia',
     lead: '¿Convivís con tu pareja y ',
