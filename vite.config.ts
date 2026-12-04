@@ -19,4 +19,14 @@ export default defineConfig({
 
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
+  build: {
+    rollupOptions: {
+      // Sitio principal + landings de anuncios (cada una en su propia ruta)
+      input: {
+        main: path.resolve(__dirname, 'index.html'),
+        viaje: path.resolve(__dirname, 'viaje-con-hijos/index.html'),
+        uniones: path.resolve(__dirname, 'uniones-convivenciales/index.html'),
+      },
+    },
+  },
 })
