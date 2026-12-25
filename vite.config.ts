@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import path from 'path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
+import { entradasEstaticas, paginasEstaticas } from './vite-paginas'
 
 export default defineConfig({
   plugins: [
@@ -9,6 +10,7 @@ export default defineConfig({
     // Tailwind is not being actively used – do not remove them
     react(),
     tailwindcss(),
+    paginasEstaticas(),
   ],
   resolve: {
     alias: {
@@ -26,6 +28,8 @@ export default defineConfig({
         main: path.resolve(__dirname, 'index.html'),
         viaje: path.resolve(__dirname, 'viaje-con-hijos/index.html'),
         uniones: path.resolve(__dirname, 'uniones-convivenciales/index.html'),
+        // Especialidades, abogados y blog (HTML estático, ver vite-paginas.ts)
+        ...entradasEstaticas,
       },
     },
   },
